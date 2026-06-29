@@ -1,0 +1,11 @@
+[project]
+name = "customer-notification-automation"
+version = "0.1.0"
+description = "Webhook event handling and customer notification automation project"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pillow>=10.0.0",
+    "python-dotenv>=1.0.0",
+    "requests>=2.32.0",
+]
